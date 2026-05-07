@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Visual Studio local state
+.vs/
+*.user
+*.suo
+
+# Debug symbols and logs
+*.pdb
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
